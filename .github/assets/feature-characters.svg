@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 160" role="img" aria-label="62 Character Profiles with directory and allies/rivals">
+  <style>
+    :root { --card: #0e1319; --border: #c9a45c; --fg: #f3ede0; --sub: #aeb6c2; --accent: #e6c887; }
+    @media (prefers-color-scheme: light) { :root { --card: #f7f4ec; --border: #9b7d42; --fg: #141920; --sub: #4b5563; --accent: #9b7d42; } }
+    .h { font: 700 19px Georgia, serif; fill: var(--fg); }
+    .p { font: 400 13.5px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: var(--sub); }
+  </style>
+  <rect x="1" y="1" width="398" height="158" rx="12" fill="var(--card)" stroke="var(--border)" stroke-opacity="0.45" stroke-width="1.5" />
+  <rect x="24" y="22" width="44" height="44" rx="10" fill="var(--accent)" fill-opacity="0.16" stroke="var(--accent)" stroke-opacity="0.4" />
+  <g transform="translate(34 32)" fill="none" stroke="var(--accent)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="9.5" cy="8.5" r="3.5" />
+    <path d="M3 19c0-3.2 2.9-5.5 6.5-5.5S16 15.8 16 19" />
+    <path d="M16.5 8.5a2.6 2.6 0 1 1 0 5.2M19.5 18.8c0-2.1-1.3-3.7-3.2-4.4" />
+  </g>
+  <text class="h" x="24" y="102">62 Character Dossiers</text>
+  <text class="p" x="24" y="128">Portraits, powers, bios, Phase I–III arcs,</text>
+  <text class="p" x="24" y="145">and clickable ally and rival links.</text>
+</svg>

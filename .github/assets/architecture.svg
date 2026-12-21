@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 270" role="img" aria-label="Architecture: src/data feeds useAtlasStore, BattleworldGlobe (Three.js), and HUD Drawers">
+  <style>
+    :root { --card: #0e1319; --border: #c9a45c; --fg: #f3ede0; --sub: #aeb6c2; --accent: #22c58b; --gold: #e6c887; }
+    @media (prefers-color-scheme: light) { :root { --card: #f7f4ec; --border: #9b7d42; --fg: #141920; --sub: #4b5563; --accent: #158059; --gold: #9b7d42; } }
+    .box { fill: var(--card); stroke: var(--border); stroke-opacity: 0.55; stroke-width: 1.5; }
+    .hot { stroke: var(--accent); stroke-opacity: 0.9; }
+    .t { font: 700 16px Georgia, serif; fill: var(--fg); text-anchor: middle; }
+    .s { font: 400 11.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--sub); text-anchor: middle; }
+    .arrow { stroke: var(--accent); stroke-width: 2; fill: none; marker-end: url(#ah); stroke-dasharray: 5 5; animation: flow 1.6s linear infinite; }
+    .arrow-gold { stroke: var(--gold); stroke-width: 1.8; fill: none; marker-end: url(#ahg); }
+    @keyframes flow { to { stroke-dashoffset: -10; } }
+  </style>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10z" fill="var(--accent)" />
+    </marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10z" fill="var(--gold)" />
+    </marker>
+  </defs>
+
+  <!-- Data & Assets -->
+  <rect class="box" x="30" y="34" width="210" height="84" rx="12" />
+  <text class="t" x="135" y="70">Typed Canon Data</text>
+  <text class="s" x="135" y="92">src/data/*.ts</text>
+
+  <rect class="box" x="30" y="152" width="210" height="84" rx="12" />
+  <text class="t" x="135" y="188">Local Asset Bundle</text>
+  <text class="s" x="135" y="210">public/assets/ (102 files)</text>
+
+  <!-- State Store -->
+  <rect class="box hot" x="355" y="93" width="220" height="84" rx="12" />
+  <text class="t" x="465" y="129">Atlas Store &amp; Audio</text>
+  <text class="s" x="465" y="151">useAtlasStore + Web Audio</text>
+
+  <!-- Renderers -->
+  <rect class="box" x="690" y="34" width="240" height="84" rx="12" />
+  <text class="t" x="810" y="70">Battleworld Globe</text>
+  <text class="s" x="810" y="92">Three.js · Voronoi · GLSL</text>
+
+  <rect class="box" x="690" y="152" width="240" height="84" rx="12" />
+  <text class="t" x="810" y="188">Royal Atlas HUD</text>
+  <text class="s" x="810" y="210">Drawers · Search · Codex</text>
+
+  <!-- Connectors -->
+  <path class="arrow" d="M240 76 C295 76 300 120 355 120" />
+  <path class="arrow-gold" d="M240 194 C295 194 300 150 355 150" />
+  <path class="arrow" d="M575 120 C630 120 635 76 690 76" />
+  <path class="arrow" d="M575 150 C630 150 635 194 690 194" />
+</svg>

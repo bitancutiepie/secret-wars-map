@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 24" role="img" aria-label="section divider">
+  <style>
+    :root { --gold: #c9a45c; --emerald: #22c58b; }
+    @media (prefers-color-scheme: light) { :root { --gold: #9b7d42; --emerald: #158059; } }
+  </style>
+  <defs>
+    <linearGradient id="div-line" x1="0" x2="1">
+      <stop offset="0" stop-color="var(--gold)" stop-opacity="0" />
+      <stop offset="0.35" stop-color="var(--gold)" stop-opacity="0.6" />
+      <stop offset="0.5" stop-color="var(--emerald)" stop-opacity="0.95" />
+      <stop offset="0.65" stop-color="var(--gold)" stop-opacity="0.6" />
+      <stop offset="1" stop-color="var(--gold)" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="11" width="1280" height="1.5" fill="url(#div-line)" />
+  <polygon points="640,4 648,12 640,20 632,12" fill="var(--emerald)" stroke="var(--gold)" stroke-width="1.2" />
+</svg>

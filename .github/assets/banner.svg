@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-label="Secret Wars: Royal Atlas of Battleworld banner">
+  <style>
+    :root {
+      --bg1: #070a0e;
+      --bg2: #111820;
+      --fg: #f3ede0;
+      --sub: #b8ae99;
+      --gold: #c9a45c;
+      --gold-hi: #e6c887;
+      --emerald: #22c58b;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg1: #f5f1e8;
+        --bg2: #e7dfd0;
+        --fg: #141920;
+        --sub: #4b5563;
+        --gold: #9b7d42;
+        --gold-hi: #7c622e;
+        --emerald: #158059;
+      }
+    }
+    .kicker { font: 600 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--emerald); letter-spacing: 3px; }
+    .title { font: 700 62px Georgia, "Times New Roman", serif; fill: var(--fg); letter-spacing: 6px; }
+    .sub { font: 400 22px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: var(--sub); }
+    .meta { font: 500 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--gold-hi); letter-spacing: 1px; }
+    .spin { transform-origin: 1030px 160px; animation: rot 28s linear infinite; }
+    .spin-rev { transform-origin: 1030px 160px; animation: rot 42s linear infinite reverse; }
+    .pulse { animation: glow 5s ease-in-out infinite; }
+    @keyframes rot { to { transform: rotate(360deg); } }
+    @keyframes glow { 0%, 100% { opacity: 0.4; } 50% { opacity: 0.72; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="var(--bg1)" />
+      <stop offset="1" stop-color="var(--bg2)" />
+    </linearGradient>
+    <radialGradient id="halo" cx="0.805" cy="0.5" r="0.36">
+      <stop offset="0" stop-color="var(--emerald)" stop-opacity="0.32" />
+      <stop offset="0.65" stop-color="var(--gold)" stop-opacity="0.1" />
+      <stop offset="1" stop-color="var(--bg2)" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="var(--gold)" stroke-opacity="0.06" />
+    </pattern>
+  </defs>
+  <rect width="1280" height="320" rx="16" fill="url(#bg)" stroke="var(--gold)" stroke-opacity="0.38" stroke-width="1.5" />
+  <rect width="1280" height="320" rx="16" fill="url(#grid)" />
+  <rect class="pulse" width="1280" height="320" rx="16" fill="url(#halo)" />
+
+  <!-- Corner filigree -->
+  <path d="M18 42V22a4 4 0 0 1 4-4h20M1238 18h20a4 4 0 0 1 4 4v20M18 278v20a4 4 0 0 0 4 4h20M1238 302h20a4 4 0 0 0 4-4v-20"
+        fill="none" stroke="var(--gold)" stroke-width="1.4" stroke-opacity="0.7" />
+
+  <!-- Stylized Battleworld Armillary Globe -->
+  <g transform="translate(1030 160)">
+    <circle r="112" fill="none" stroke="var(--gold)" stroke-opacity="0.22" stroke-width="1" />
+    <circle r="86" fill="var(--bg1)" fill-opacity="0.7" stroke="var(--emerald)" stroke-opacity="0.68" stroke-width="1.8" />
+    <ellipse rx="86" ry="32" fill="none" stroke="var(--gold)" stroke-opacity="0.4" stroke-width="1" />
+    <ellipse rx="32" ry="86" fill="none" stroke="var(--gold)" stroke-opacity="0.34" stroke-width="1" />
+    <path d="M-82 28 Q0 58 82 28" fill="none" stroke="var(--gold-hi)" stroke-width="2" stroke-dasharray="5 3" stroke-opacity="0.82" />
+    <polygon points="0,-64 14,-20 56,-20 22,6 34,48 0,24 -34,48 -22,6 -56,-20 -14,-20"
+             fill="var(--emerald)" fill-opacity="0.16" stroke="var(--gold)" stroke-width="1" stroke-opacity="0.5" />
+    <circle cx="0" cy="-64" r="4" fill="var(--emerald)" />
+    <circle cx="0" cy="0" r="6" fill="var(--gold-hi)" />
+  </g>
+  <g class="spin">
+    <ellipse cx="1030" cy="160" rx="126" ry="44" fill="none" stroke="var(--gold)" stroke-opacity="0.45" stroke-width="1.2" transform="rotate(-18 1030 160)" />
+  </g>
+  <g class="spin-rev">
+    <ellipse cx="1030" cy="160" rx="122" ry="36" fill="none" stroke="var(--emerald)" stroke-opacity="0.36" stroke-width="1" stroke-dasharray="4 6" transform="rotate(26 1030 160)" />
+  </g>
+
+  <!-- Title Lockup -->
+  <rect x="74" y="66" width="52" height="3" rx="1.5" fill="var(--emerald)" />
+  <text class="kicker" x="140" y="72">GOD EMPEROR DOOM&#39;S ROYAL ATLAS</text>
+  <text class="title" x="72" y="150">SECRET WARS</text>
+  <text class="sub" x="74" y="198">Interactive 3D Battleworld globe, 62 character dossiers,</text>
+  <text class="sub" x="74" y="228">and an Avengers: Doomsday comic bridge.</text>
+  <text class="meta" x="74" y="274">REACT 18  ·  THREE.JS  ·  TYPESCRIPT  ·  40 DOMAINS  ·  4 LANDMARKS</text>
+</svg>

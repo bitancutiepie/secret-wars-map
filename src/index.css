@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-void: #05070a;
+  --bg-marble: #0b0e12;
+  --bg-slate: #131820;
+  --panel-glass: rgba(11, 15, 20, 0.84);
+  --panel-glass-strong: rgba(8, 11, 16, 0.92);
+  --emerald-deep: #146848;
+  --emerald: #1f9d6d;
+  --emerald-bright: #38d399;
+  --gold-muted: #9b7d42;
+  --gold: #c9a45c;
+  --gold-bright: #e6c887;
+  --gold-border: rgba(201, 164, 92, 0.28);
+  --gold-border-strong: rgba(230, 200, 135, 0.5);
+  --ivory: #f3ede0;
+  --parchment-muted: #b4a992;
+  --siege-crimson: #c24943;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-void);
+    color: var(--ivory);
+    font-family: 'Source Sans 3', system-ui, -apple-system, sans-serif;
+    caret-color: var(--gold-bright);
+    overflow: hidden;
+  }
+
+  ::selection {
+    background-color: rgba(31, 157, 109, 0.38);
+    color: var(--ivory);
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  :focus-visible {
+    outline: 1px solid rgba(56, 211, 153, 0.75);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .atlas-panel {
+    background: linear-gradient(
+      165deg,
+      rgba(17, 23, 30, 0.88) 0%,
+      rgba(10, 14, 19, 0.9) 60%,
+      rgba(8, 11, 15, 0.93) 100%
+    );
+    border: 1px solid var(--gold-border);
+    box-shadow:
+      0 24px 64px -18px rgba(0, 0, 0, 0.82),
+      inset 0 1px 0 rgba(230, 200, 135, 0.14),
+      inset 0 -1px 0 rgba(31, 157, 109, 0.08);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+
+  .atlas-hairline {
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(201, 164, 92, 0.45) 28%,
+      rgba(230, 200, 135, 0.65) 50%,
+      rgba(201, 164, 92, 0.45) 72%,
+      transparent 100%
+    );
+  }
+
+  .atlas-gold-text {
+    color: #ecd196;
+    text-shadow: 0 2px 18px rgba(201, 164, 92, 0.22);
+  }
+
+  .atlas-filigree-sheen {
+    background: linear-gradient(
+      105deg,
+      rgba(201, 164, 92, 0.08) 0%,
+      rgba(230, 200, 135, 0.24) 45%,
+      rgba(56, 211, 153, 0.14) 55%,
+      rgba(201, 164, 92, 0.08) 100%
+    );
+    background-size: 220% 100%;
+    animation: filigree-sheen 7s linear infinite;
+  }
+
+  .atlas-vignette {
+    background: radial-gradient(
+      ellipse at center,
+      transparent 48%,
+      rgba(5, 7, 10, 0.42) 82%,
+      rgba(5, 7, 10, 0.8) 100%
+    );
+  }
+}
+
+/* Subtle royal custom scrollbars */
+.atlas-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(201, 164, 92, 0.35) rgba(5, 7, 10, 0.3);
+}
+
+.atlas-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.atlas-scroll::-webkit-scrollbar-track {
+  background: rgba(5, 7, 10, 0.35);
+}
+
+.atlas-scroll::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, rgba(201, 164, 92, 0.45), rgba(31, 157, 109, 0.45));
+  border-radius: 3px;
+}
+
+.atlas-scroll::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, rgba(230, 200, 135, 0.7), rgba(56, 211, 153, 0.65));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .atlas-filigree-sheen,
+  .animate-slow-spin,
+  .animate-atlas-fade-in,
+  .animate-atlas-slide-right {
+    animation: none !important;
+  }
+}

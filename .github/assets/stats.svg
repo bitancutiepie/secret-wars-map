@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 120" role="img" aria-label="Atlas metrics: 40 domains, 4 landmarks, 62 characters, 28 MCU bridge entries, 26 reading items, 102 local assets">
+  <style>
+    :root { --card: #0e1319; --border: #c9a45c; --num: #f3ede0; --lbl: #aeb6c2; --accent: #22c58b; }
+    @media (prefers-color-scheme: light) { :root { --card: #f7f4ec; --border: #9b7d42; --num: #141920; --lbl: #4b5563; --accent: #158059; } }
+    .n { font: 700 30px Georgia, serif; fill: var(--num); text-anchor: middle; }
+    .l { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--lbl); text-anchor: middle; letter-spacing: 1.5px; }
+    .hi { fill: var(--accent); }
+  </style>
+  <rect x="1" y="1" width="958" height="118" rx="12" fill="var(--card)" stroke="var(--border)" stroke-opacity="0.4" stroke-width="1.5" />
+  <line x1="160" y1="24" x2="160" y2="96" stroke="var(--border)" stroke-opacity="0.24" />
+  <line x1="320" y1="24" x2="320" y2="96" stroke="var(--border)" stroke-opacity="0.24" />
+  <line x1="480" y1="24" x2="480" y2="96" stroke="var(--border)" stroke-opacity="0.24" />
+  <line x1="640" y1="24" x2="640" y2="96" stroke="var(--border)" stroke-opacity="0.24" />
+  <line x1="800" y1="24" x2="800" y2="96" stroke="var(--border)" stroke-opacity="0.24" />
+
+  <text class="n hi" x="80" y="60">40</text>
+  <text class="l" x="80" y="84">DOMAINS</text>
+
+  <text class="n" x="240" y="60">4</text>
+  <text class="l" x="240" y="84">LANDMARKS</text>
+
+  <text class="n hi" x="400" y="60">62</text>
+  <text class="l" x="400" y="84">CHARACTERS</text>
+
+  <text class="n" x="560" y="60">28</text>
+  <text class="l" x="560" y="84">MCU BRIDGE</text>
+
+  <text class="n hi" x="720" y="60">26</text>
+  <text class="l" x="720" y="84">READING LIST</text>
+
+  <text class="n" x="880" y="60">102</text>
+  <text class="l" x="880" y="84">LOCAL ASSETS</text>
+</svg>

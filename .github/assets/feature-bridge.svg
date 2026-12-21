@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 160" role="img" aria-label="Post-Doomsday MCU Bridge and reading order">
+  <style>
+    :root { --card: #0e1319; --border: #c9a45c; --fg: #f3ede0; --sub: #aeb6c2; --accent: #22c58b; }
+    @media (prefers-color-scheme: light) { :root { --card: #f7f4ec; --border: #9b7d42; --fg: #141920; --sub: #4b5563; --accent: #158059; } }
+    .h { font: 700 19px Georgia, serif; fill: var(--fg); }
+    .p { font: 400 13.5px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: var(--sub); }
+  </style>
+  <rect x="1" y="1" width="398" height="158" rx="12" fill="var(--card)" stroke="var(--border)" stroke-opacity="0.45" stroke-width="1.5" />
+  <rect x="24" y="22" width="44" height="44" rx="10" fill="var(--accent)" fill-opacity="0.16" stroke="var(--accent)" stroke-opacity="0.4" />
+  <g transform="translate(34 32)" fill="none" stroke="var(--accent)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 17l5-5-5-5" />
+    <path d="M20 7l-5 5 5 5" />
+    <path d="M9 12h6" />
+  </g>
+  <text class="h" x="24" y="102">MCU Bridge &amp; Codex</text>
+  <text class="p" x="24" y="128">28 Doomsday comparisons tagged as MCU,</text>
+  <text class="p" x="24" y="145">comic canon, or theory, plus 26 reads.</text>
+</svg>
